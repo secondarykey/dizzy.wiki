@@ -1,24 +1,10 @@
-Do you think "Datastore is so difficult that it makes me dizzy"
-...That's right.
-But I think Datastore(GAE) is lovely.
+Datastore(GoogleAppEngine)用のメンテナンスコードを出力する機能を作っています。
+READMEにある感じで使っていただけるようにしていきます。
 
-ってことで作っていくことにしました。
-簡単なDatastore(AppEngine)向けのマスタメンテ機能です。
+[インストール](Install)
 
+[使い方](Manuals)
 
-## developers
+[ページデザイナ向け](designers)
 
-* GenerateKey()の実装でキーの値を変更できます。
-
-* go run tool/release.go
-
-を行うとテンプレートの値を変数に変更
-
-* HTMLにはJavaScriptを出力してません。
-
-これは難しいJavaScriptを書くと混乱すると思ったからです。
-独自実装が欲しい場合は付け足しましょう
-
-* MDLを使用
-
-* Putを使わなければViewとして使用
+[開発者向け](developers)
